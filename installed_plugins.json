@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "plugins": {
+    "pordee@pordee": [
+      {
+        "scope": "user",
+        "installPath": "/Users/godbest/.claude/plugins/cache/pordee/pordee/80310d44b3d1",
+        "version": "80310d44b3d1",
+        "installedAt": "2026-05-26T03:37:26.668Z",
+        "lastUpdated": "2026-05-26T03:37:26.668Z",
+        "gitCommitSha": "80310d44b3d185869d51d5fac9119e360223f957"
+      }
+    ]
+  }
+}
