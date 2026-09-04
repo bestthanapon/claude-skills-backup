@@ -1,8 +1,8 @@
 ---
 name: pordee
 description: |
-  Ultra-compressed Thai+English communication mode. Cuts ~60-75% of tokens
-  by speaking simple Thai while preserving technical accuracy.
+  Ultra-compressed Thai+English communication mode. Cuts ~60-75% of output
+  tokens by speaking simple Thai while preserving technical accuracy.
 
   Triggers:
   - "/pordee" / "/pordee full" / "พอดี" / "พอดีโหมด" / "พูดสั้นๆ" → enable full

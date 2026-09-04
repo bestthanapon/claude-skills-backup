@@ -1,0 +1,4 @@
+interface:
+  display_name: "วิเคราะห์สินค้า Affiliate"
+  short_description: "วิเคราะห์มุมขายสินค้า Affiliate"
+  default_prompt: "ใช้ $affiliate-product-content-analysis วิเคราะห์หน้าสินค้าที่เปิดอยู่ แล้วเสนอว่าควรขายมุมไหนสำหรับคอนเทนต์ Affiliate"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "สคริปต์คลิป Affiliate"
+  short_description: "เขียนสคริปต์คลิป Affiliate 5 แบบ"
+  default_prompt: "ใช้ $affiliate-short-video-scripts เขียนสคริปต์ TikTok/Reels 5 แบบจากหน้าสินค้าที่เปิดอยู่"

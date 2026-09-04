@@ -1,0 +1,4 @@
+interface:
+  display_name: "หามุมขายสินค้า 10 มุม"
+  short_description: "แตก 10 มุมขายสำหรับ Affiliate"
+  default_prompt: "ใช้ $affiliate-10-sales-angles สร้างมุมขายสินค้า 10 มุมจากหน้าสินค้าที่เปิดอยู่"

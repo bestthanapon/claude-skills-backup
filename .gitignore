@@ -1,3 +1,4 @@
 settings.json
 plugins/data/
 *.env
+.DS_Store

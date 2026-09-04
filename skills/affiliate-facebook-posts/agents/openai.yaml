@@ -1,0 +1,4 @@
+interface:
+  display_name: "เขียนโพสต์ขาย Affiliate"
+  short_description: "เขียนโพสต์ Facebook Affiliate 5 แบบ"
+  default_prompt: "ใช้ $affiliate-facebook-posts เขียนโพสต์ Facebook ขายสินค้า Affiliate 5 แบบจากหน้าสินค้าที่เปิดอยู่"

@@ -4,11 +4,41 @@
     "pordee@pordee": [
       {
         "scope": "user",
-        "installPath": "/Users/godbest/.claude/plugins/cache/pordee/pordee/80310d44b3d1",
-        "version": "80310d44b3d1",
+        "installPath": "/Users/godbest/.claude/plugins/cache/pordee/pordee/32f6e5518ca7",
+        "version": "32f6e5518ca7",
         "installedAt": "2026-05-26T03:37:26.668Z",
-        "lastUpdated": "2026-05-26T03:37:26.668Z",
-        "gitCommitSha": "80310d44b3d185869d51d5fac9119e360223f957"
+        "lastUpdated": "2026-08-06T04:23:08.869Z",
+        "gitCommitSha": "32f6e5518ca72426998ccac91a6e51acc1abea6d"
+      }
+    ],
+    "mattpocock-skills@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/godbest/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.2.3",
+        "version": "1.2.3",
+        "installedAt": "2026-08-10T02:26:05.386Z",
+        "lastUpdated": "2026-08-17T08:55:38.187Z",
+        "gitCommitSha": "8b36d4fb2635b3c21998dcd8144439c9e5ba7302"
+      }
+    ],
+    "vercel@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/godbest/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1",
+        "version": "0.45.1",
+        "installedAt": "2026-08-17T09:11:16.542Z",
+        "lastUpdated": "2026-08-17T09:11:16.542Z",
+        "gitCommitSha": "19606ac163fef2f8f967fa14ae13522d68efeccd"
+      }
+    ],
+    "diagram-design@diagram-design": [
+      {
+        "scope": "user",
+        "installPath": "/Users/godbest/.claude/plugins/cache/diagram-design/diagram-design/2.6.1",
+        "version": "2.6.1",
+        "installedAt": "2026-08-21T07:31:12.164Z",
+        "lastUpdated": "2026-08-21T07:31:12.164Z",
+        "gitCommitSha": "5538b35116bf5392cabe2cd68bdbc3cf3d09cc9a"
       }
     ]
   }

@@ -1,7 +1,7 @@
 ---
 name: chatgpt-image-gen
 description: Image generation via ChatGPT in the browser. Use when the user needs images, illustrations, icons, or graphics generated. Takes a brief, crafts a detailed image prompt, drives chatgpt.com through the Claude in Chrome extension, waits for generation, and saves the result locally. Trigger on "สร้างรูป", "ทำรูป", "generate image", "illustration", "ขอรูป".
-tools: All tools
+tools: "*"
 model: inherit
 ---
 
